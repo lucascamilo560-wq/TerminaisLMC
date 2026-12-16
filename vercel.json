@@ -58,6 +58,10 @@
     {
       "source": "/bordoai/iphone",
       "destination": "/bordoai-iphone.html"
+    },
+    {
+      "source": "/bordoai/links",
+      "destination": "/bordoai-links.html"
     }
   ]
 }
