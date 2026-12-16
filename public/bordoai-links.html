@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#041827" />
+  <meta name="description" content="BordoAi — escala, certificados e rotina de bordo. Conheça o app, baixe no Android ou instale no iPhone. Grátis." />
+  <meta name="robots" content="index,follow" />
+  <meta property="og:title" content="BordoAi | Marítimos" />
+  <meta property="og:description" content="Quem vive o mar não tem tempo pra bagunça. Organize escala, certificados e rotina. Baixe grátis." />
+  <meta property="og:image" content="/og-image.png" />
+  <link rel="icon" href="/favicon.png" />
+  <title>BordoAi | Marítimos — Links</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    :root { color-scheme: dark; --bg:#03131f; --card:#08243a; --cyan:#35d9f3; --text:#f5fbff; --muted:#a9c0cf; --line:rgba(53,217,243,.22); }
+    body { margin:0; min-height:100vh; font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:radial-gradient(circle at 50% 0%,#0b3b5d 0,#061f31 35%,#03131f 72%); color:var(--text); }
+    .shell { width:min(560px,100%); margin:0 auto; padding:calc(36px + env(safe-area-inset-top)) 18px calc(36px + env(safe-area-inset-bottom)); text-align:center; }
+    .avatar { width:104px; height:104px; border-radius:50%; border:3px solid var(--cyan); box-shadow:0 0 36px rgba(53,217,243,.35); object-fit:cover; }
+    h1 { margin:18px 0 4px; font-size:1.7rem; letter-spacing:-.02em; }
+    .handle { color:var(--cyan); font-weight:700; }
+    .bio { margin:16px auto 0; max-width:440px; color:#c9d8e1; line-height:1.55; font-size:1.02rem; }
+    .badge { display:inline-block; margin-top:14px; padding:7px 14px; border-radius:999px; color:#01202d; background:linear-gradient(180deg,#58e7fb,#24cce8); font-weight:800; font-size:.85rem; }
+    .links { display:grid; gap:14px; margin-top:30px; text-align:left; }
+    .card { display:flex; align-items:center; gap:16px; padding:20px; border-radius:20px; background:linear-gradient(180deg,rgba(10,45,72,.96),rgba(5,29,47,.96)); border:1px solid var(--line); color:var(--text); text-decoration:none; box-shadow:0 16px 44px rgba(0,0,0,.25); }
+    .card:active { transform:scale(.985); }
+    .card.featured { border-color:rgba(53,217,243,.55); background:linear-gradient(180deg,rgba(14,64,99,.98),rgba(6,36,58,.98)); }
+    .icon { flex:0 0 52px; width:52px; height:52px; display:grid; place-items:center; border-radius:15px; background:rgba(53,217,243,.1); border:1px solid rgba(53,217,243,.2); font-size:1.5rem; }
+    .card strong { display:block; font-size:1.12rem; }
+    .card span.sub { display:block; margin-top:3px; color:var(--muted); font-size:.92rem; line-height:1.4; }
+    .arrow { margin-left:auto; color:var(--cyan); font-size:1.3rem; font-weight:800; }
+    .features { display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-top:28px; }
+    .features span { padding:8px 14px; border-radius:999px; border:1px solid rgba(255,255,255,.12); color:#d8f8fd; font-size:.88rem; font-weight:600; }
+    footer { margin-top:34px; color:var(--muted); font-size:.88rem; line-height:1.5; }
+    footer a { color:var(--cyan); text-decoration:none; font-weight:700; }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <img class="avatar" src="/favicon.png" alt="BordoAi" />
+    <h1>BordoAi | Marítimos</h1>
+    <div class="handle">@bordo_ai</div>
+    <p class="bio">Quem vive o mar não tem tempo pra bagunça. O BordoAi organiza escala, certificados e rotina. Feito por quem vive a bordo.</p>
+    <span class="badge">Baixe grátis</span>
+    <nav class="links" aria-label="Links do BordoAi">
+      <a class="card featured" href="/bordoai/android">
+        <span class="icon" aria-hidden="true">▶</span>
+        <span><strong>Baixar no Android</strong><span class="sub">Google Play — grátis, direto no seu celular</span></span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="card" href="/bordoai/iphone">
+        <span class="icon" aria-hidden="true"></span>
+        <span><strong>Instalar no iPhone</strong><span class="sub">Via Web/PWA, pela Tela de Início</span></span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="card" href="/bordoai">
+        <span class="icon" aria-hidden="true">⚓</span>
+        <span><strong>Conheça o BordoAi</strong><span class="sub">Escala, certificados, lembretes e família</span></span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+    </nav>
+    <div class="features"><span>Escala 14x28</span><span>Certificados</span><span>Lembretes</span></div>
+    <footer>Feito por quem vive a bordo.<br /><a href="/">Terminais LMC</a></footer>
+  </main>
+</body>
+</html>
