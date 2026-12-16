@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#041827" />
+  <meta name="theme-color" content="#04231f" />
   <meta name="description" content="BordoAi — escala, certificados e rotina de bordo. Conheça o app, baixe no Android ou instale no iPhone. Grátis." />
   <meta name="robots" content="index,follow" />
   <meta property="og:title" content="BordoAi | Marítimos" />
@@ -13,26 +13,33 @@
   <title>BordoAi | Marítimos — Links</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; }
-    :root { color-scheme: dark; --bg:#03131f; --card:#08243a; --cyan:#35d9f3; --text:#f5fbff; --muted:#a9c0cf; --line:rgba(53,217,243,.22); }
-    body { margin:0; min-height:100vh; font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:radial-gradient(circle at 50% 0%,#0b3b5d 0,#061f31 35%,#03131f 72%); color:var(--text); }
+    :root { color-scheme: dark; --mint:#3fe0c5; --text:#f2fffb; --muted:#a8ccc4; }
+    body { margin:0; min-height:100vh; font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:radial-gradient(circle at 50% 0%,#0a4a42 0,#06332e 42%,#04231f 78%); color:var(--text); }
     .shell { width:min(560px,100%); margin:0 auto; padding:calc(36px + env(safe-area-inset-top)) 18px calc(36px + env(safe-area-inset-bottom)); text-align:center; }
-    .avatar { width:104px; height:104px; border-radius:50%; border:3px solid var(--cyan); box-shadow:0 0 36px rgba(53,217,243,.35); object-fit:cover; }
+    .avatar { width:104px; height:104px; border-radius:50%; border:3px solid var(--mint); box-shadow:0 0 36px rgba(63,224,197,.35); object-fit:cover; }
     h1 { margin:18px 0 4px; font-size:1.7rem; letter-spacing:-.02em; }
-    .handle { color:var(--cyan); font-weight:700; }
-    .bio { margin:16px auto 0; max-width:440px; color:#c9d8e1; line-height:1.55; font-size:1.02rem; }
-    .badge { display:inline-block; margin-top:14px; padding:7px 14px; border-radius:999px; color:#01202d; background:linear-gradient(180deg,#58e7fb,#24cce8); font-weight:800; font-size:.85rem; }
+    .handle { color:var(--mint); font-weight:700; }
+    .bio { margin:16px auto 0; max-width:460px; color:#cfe8e2; line-height:1.55; font-size:1.05rem; }
+    .bio strong { color:#fff; }
+    .badge { display:inline-block; margin-top:16px; padding:10px 22px; border-radius:999px; color:#04302a; background:linear-gradient(180deg,#5ff0d4,#2fd3b4); font-weight:800; box-shadow:0 10px 28px rgba(63,224,197,.3); }
     .links { display:grid; gap:14px; margin-top:30px; text-align:left; }
-    .card { display:flex; align-items:center; gap:16px; padding:20px; border-radius:20px; background:linear-gradient(180deg,rgba(10,45,72,.96),rgba(5,29,47,.96)); border:1px solid var(--line); color:var(--text); text-decoration:none; box-shadow:0 16px 44px rgba(0,0,0,.25); }
+    .card { display:flex; align-items:center; gap:16px; padding:20px; border-radius:24px; background:rgba(6,48,43,.72); border:1px solid rgba(63,224,197,.22); color:var(--text); text-decoration:none; box-shadow:0 16px 44px rgba(0,0,0,.25); }
     .card:active { transform:scale(.985); }
-    .card.featured { border-color:rgba(53,217,243,.55); background:linear-gradient(180deg,rgba(14,64,99,.98),rgba(6,36,58,.98)); }
-    .icon { flex:0 0 52px; width:52px; height:52px; display:grid; place-items:center; border-radius:15px; background:rgba(53,217,243,.1); border:1px solid rgba(53,217,243,.2); font-size:1.5rem; }
-    .card strong { display:block; font-size:1.12rem; }
-    .card span.sub { display:block; margin-top:3px; color:var(--muted); font-size:.92rem; line-height:1.4; }
-    .arrow { margin-left:auto; color:var(--cyan); font-size:1.3rem; font-weight:800; }
-    .features { display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-top:28px; }
-    .features span { padding:8px 14px; border-radius:999px; border:1px solid rgba(255,255,255,.12); color:#d8f8fd; font-size:.88rem; font-weight:600; }
-    footer { margin-top:34px; color:var(--muted); font-size:.88rem; line-height:1.5; }
-    footer a { color:var(--cyan); text-decoration:none; font-weight:700; }
+    .card.featured { background:linear-gradient(180deg,#f4fffc,#dff7f0); color:#07332c; border-color:transparent; }
+    .icon { flex:0 0 58px; width:58px; height:58px; display:grid; place-items:center; border-radius:17px; background:rgba(63,224,197,.12); border:1px solid rgba(63,224,197,.25); font-size:1.45rem; color:var(--mint); }
+    .featured .icon { background:linear-gradient(180deg,#0a5a4e,#063f36); color:#fff; border-color:transparent; }
+    .card strong { display:block; font-size:1.18rem; letter-spacing:-.01em; }
+    .card span.sub { display:block; margin-top:3px; color:var(--muted); font-size:.95rem; line-height:1.4; }
+    .featured span.sub { color:#3d6a61; }
+    .arrow { margin-left:auto; flex:0 0 44px; width:44px; height:44px; display:grid; place-items:center; border-radius:50%; background:rgba(63,224,197,.14); color:var(--mint); font-size:1.15rem; font-weight:800; }
+    .featured .arrow { background:#07332c; color:#fff; }
+    .features { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:26px; }
+    .feature { padding:18px 8px; border-radius:20px; background:rgba(6,48,43,.72); border:1px solid rgba(63,224,197,.18); }
+    .feature .fic { font-size:1.5rem; color:var(--mint); }
+    .feature p { margin:8px 0 0; font-weight:700; font-size:.95rem; line-height:1.3; }
+    footer { margin-top:32px; color:var(--muted); font-size:.92rem; line-height:1.6; }
+    footer strong { color:#fff; }
+    footer a { color:inherit; text-decoration:none; }
   </style>
 </head>
 <body>
@@ -40,27 +47,31 @@
     <img class="avatar" src="/favicon.png" alt="BordoAi" />
     <h1>BordoAi | Marítimos</h1>
     <div class="handle">@bordo_ai</div>
-    <p class="bio">Quem vive o mar não tem tempo pra bagunça. O BordoAi organiza escala, certificados e rotina. Feito por quem vive a bordo.</p>
-    <span class="badge">Baixe grátis</span>
+    <p class="bio">Quem vive o mar não tem tempo pra bagunça. O BordoAi organiza <strong>escala, certificados e rotina</strong> — feito por quem vive a bordo.</p>
+    <span class="badge">✓ Baixe grátis</span>
     <nav class="links" aria-label="Links do BordoAi">
+      <a class="card" href="/bordoai">
+        <span class="icon" aria-hidden="true">🧭</span>
+        <span><strong>Conheça o BordoAi</strong><span class="sub">Veja como o app organiza sua vida a bordo</span></span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
       <a class="card featured" href="/bordoai/android">
         <span class="icon" aria-hidden="true">▶</span>
-        <span><strong>Baixar no Android</strong><span class="sub">Google Play — grátis, direto no seu celular</span></span>
-        <span class="arrow" aria-hidden="true">›</span>
+        <span><strong>Baixar no Android</strong><span class="sub">App oficial na Google Play</span></span>
+        <span class="arrow" aria-hidden="true">→</span>
       </a>
       <a class="card" href="/bordoai/iphone">
-        <span class="icon" aria-hidden="true"></span>
-        <span><strong>Instalar no iPhone</strong><span class="sub">Via Web/PWA, pela Tela de Início</span></span>
-        <span class="arrow" aria-hidden="true">›</span>
-      </a>
-      <a class="card" href="/bordoai">
-        <span class="icon" aria-hidden="true">⚓</span>
-        <span><strong>Conheça o BordoAi</strong><span class="sub">Escala, certificados, lembretes e família</span></span>
-        <span class="arrow" aria-hidden="true">›</span>
+        <span class="icon" aria-hidden="true">📱</span>
+        <span><strong>Instalar no iPhone</strong><span class="sub">Versão Web/PWA, direto pelo Safari</span></span>
+        <span class="arrow" aria-hidden="true">→</span>
       </a>
     </nav>
-    <div class="features"><span>Escala</span><span>Certificados</span><span>Conexão Marítima</span></div>
-    <footer>Feito por quem vive a bordo.<br /><a href="/">Terminais LMC</a></footer>
+    <div class="features">
+      <div class="feature"><div class="fic">🗓️</div><p>Escala de embarque</p></div>
+      <div class="feature"><div class="fic">🏅</div><p>Certificados em dia</p></div>
+      <div class="feature"><div class="fic">⚓</div><p>Conexão Marítima</p></div>
+    </div>
+    <footer><a href="/"><strong>Terminais LMC</strong> · Soluções digitais independentes</a><br />Feito por quem vive a bordo</footer>
   </main>
 </body>
 </html>
